@@ -2,4 +2,4 @@
 
 Atividades ADM WEB
 
-https://github.com/joycegabrielajf-16/ADM_WEB03
+https://joycegabrielajf-16.github.io/ADM_WEB03/
