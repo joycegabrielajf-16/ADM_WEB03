@@ -1,0 +1,330 @@
+{
+  "schema": "TechCenter-Site-Telemetry",
+  "exportedAt": "2026-11-26T20:02:41.948Z",
+  "seoMeta": {
+    "title": "Tech Center | Assistência Técnica",
+    "metaDescription": "Assistência técnica de celulares, smartphones, computadores, notebooks, tablets e eletrônicos. Solicite uma avaliação com a Tech Center.",
+    "canonical": "",
+    "htmlLang": "pt-BR",
+    "hasViewport": true,
+    "h1Count": 1,
+    "h2Count": 3,
+    "h3Count": 6,
+    "totalImages": 0,
+    "imagesWithoutAlt": 0,
+    "hasSchemaJsonLd": true,
+    "ctaCount": 12,
+    "wordCount": 384
+  },
+  "eventos": [
+    {
+      "sessao": "sess_mwxzae8r",
+      "tipo": "page_view",
+      "timestamp": 1795723300252,
+      "url": "http://127.0.0.1:3000/index.html?vscode-livepreview=true",
+      "viewport": {
+        "w": 423,
+        "h": 632
+      },
+      "scrollY": 0,
+      "dados": {
+        "titulo": "Tech Center | Assistência Técnica"
+      }
+    },
+    {
+      "sessao": "sess_mwxzae8r",
+      "tipo": "time_on_section",
+      "timestamp": 1795723301914,
+      "url": "http://127.0.0.1:3000/index.html?vscode-livepreview=true",
+      "viewport": {
+        "w": 423,
+        "h": 632
+      },
+      "scrollY": 487.61260986328125,
+      "dados": {
+        "secao": "hero",
+        "duracao_s": 2
+      }
+    },
+    {
+      "sessao": "sess_mwxzae8r",
+      "tipo": "scroll",
+      "timestamp": 1795723302013,
+      "url": "http://127.0.0.1:3000/index.html?vscode-livepreview=true",
+      "viewport": {
+        "w": 423,
+        "h": 632
+      },
+      "scrollY": 617.1171264648438,
+      "dados": {
+        "profundidade": 25
+      }
+    },
+    {
+      "sessao": "sess_mwxzae8r",
+      "tipo": "time_on_section",
+      "timestamp": 1795723302747,
+      "url": "http://127.0.0.1:3000/index.html?vscode-livepreview=true",
+      "viewport": {
+        "w": 423,
+        "h": 632
+      },
+      "scrollY": 1197.072021484375,
+      "dados": {
+        "secao": "destaques",
+        "duracao_s": 1
+      }
+    },
+    {
+      "sessao": "sess_mwxzae8r",
+      "tipo": "scroll",
+      "timestamp": 1795723302779,
+      "url": "http://127.0.0.1:3000/index.html?vscode-livepreview=true",
+      "viewport": {
+        "w": 423,
+        "h": 632
+      },
+      "scrollY": 1240.990966796875,
+      "dados": {
+        "profundidade": 50
+      }
+    },
+    {
+      "sessao": "sess_mwxzae8r",
+      "tipo": "time_on_section",
+      "timestamp": 1795723303663,
+      "url": "http://127.0.0.1:3000/index.html?vscode-livepreview=true",
+      "viewport": {
+        "w": 423,
+        "h": 632
+      },
+      "scrollY": 1927.9278564453125,
+      "dados": {
+        "secao": "conteudo",
+        "duracao_s": 1
+      }
+    },
+    {
+      "sessao": "sess_mwxzae8r",
+      "tipo": "scroll",
+      "timestamp": 1795723304546,
+      "url": "http://127.0.0.1:3000/index.html?vscode-livepreview=true",
+      "viewport": {
+        "w": 423,
+        "h": 632
+      },
+      "scrollY": 2481.98193359375,
+      "dados": {
+        "profundidade": 100
+      }
+    },
+    {
+      "sessao": "sess_mwxzae8r",
+      "tipo": "time_on_section",
+      "timestamp": 1795723307674,
+      "url": "http://127.0.0.1:3000/index.html?vscode-livepreview=true",
+      "viewport": {
+        "w": 423,
+        "h": 632
+      },
+      "scrollY": 1917.792724609375,
+      "dados": {
+        "secao": "contato",
+        "duracao_s": 4
+      }
+    },
+    {
+      "sessao": "sess_mwxzae8r",
+      "tipo": "time_on_section",
+      "timestamp": 1795723307990,
+      "url": "http://127.0.0.1:3000/index.html?vscode-livepreview=true",
+      "viewport": {
+        "w": 423,
+        "h": 632
+      },
+      "scrollY": 1171.171142578125,
+      "dados": {
+        "secao": "conteudo",
+        "duracao_s": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxzae8r",
+      "tipo": "time_on_section",
+      "timestamp": 1795723308313,
+      "url": "http://127.0.0.1:3000/index.html?vscode-livepreview=true",
+      "viewport": {
+        "w": 423,
+        "h": 632
+      },
+      "scrollY": 458.33331298828125,
+      "dados": {
+        "secao": "destaques",
+        "duracao_s": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxzae8r",
+      "tipo": "time_on_section",
+      "timestamp": 1795723317846,
+      "url": "http://127.0.0.1:3000/index.html?vscode-livepreview=true",
+      "viewport": {
+        "w": 423,
+        "h": 632
+      },
+      "scrollY": 493.24322509765625,
+      "dados": {
+        "secao": "hero",
+        "duracao_s": 10
+      }
+    },
+    {
+      "sessao": "sess_mwxzae8r",
+      "tipo": "time_on_section",
+      "timestamp": 1795723319445,
+      "url": "http://127.0.0.1:3000/index.html?vscode-livepreview=true",
+      "viewport": {
+        "w": 423,
+        "h": 632
+      },
+      "scrollY": 1224.09912109375,
+      "dados": {
+        "secao": "destaques",
+        "duracao_s": 2
+      }
+    },
+    {
+      "sessao": "sess_mwxzae8r",
+      "tipo": "time_on_section",
+      "timestamp": 1795723320729,
+      "url": "http://127.0.0.1:3000/index.html?vscode-livepreview=true",
+      "viewport": {
+        "w": 423,
+        "h": 632
+      },
+      "scrollY": 1894.1441650390625,
+      "dados": {
+        "secao": "conteudo",
+        "duracao_s": 1
+      }
+    },
+    {
+      "sessao": "sess_mwxzbjc0",
+      "tipo": "page_view",
+      "timestamp": 1795723353505,
+      "url": "http://127.0.0.1:3000/index.html?vscode-livepreview=true",
+      "viewport": {
+        "w": 423,
+        "h": 632
+      },
+      "scrollY": 0,
+      "dados": {
+        "titulo": "Tech Center | Assistência Técnica"
+      }
+    },
+    {
+      "sessao": "sess_mwxzbjc0",
+      "tipo": "time_on_section",
+      "timestamp": 1795723354310,
+      "url": "http://127.0.0.1:3000/index.html?vscode-livepreview=true",
+      "viewport": {
+        "w": 423,
+        "h": 632
+      },
+      "scrollY": 579.9549560546875,
+      "dados": {
+        "secao": "hero",
+        "duracao_s": 1
+      }
+    },
+    {
+      "sessao": "sess_mwxzbjc0",
+      "tipo": "time_on_section",
+      "timestamp": 1795723354594,
+      "url": "http://127.0.0.1:3000/index.html?vscode-livepreview=true",
+      "viewport": {
+        "w": 423,
+        "h": 632
+      },
+      "scrollY": 1222.972900390625,
+      "dados": {
+        "secao": "destaques",
+        "duracao_s": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxzbjc0",
+      "tipo": "time_on_section",
+      "timestamp": 1795723354893,
+      "url": "http://127.0.0.1:3000/index.html?vscode-livepreview=true",
+      "viewport": {
+        "w": 423,
+        "h": 632
+      },
+      "scrollY": 1969.5946044921875,
+      "dados": {
+        "secao": "conteudo",
+        "duracao_s": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxzbjc0",
+      "tipo": "scroll",
+      "timestamp": 1795723355410,
+      "url": "http://127.0.0.1:3000/index.html?vscode-livepreview=true",
+      "viewport": {
+        "w": 423,
+        "h": 632
+      },
+      "scrollY": 2483.108154296875,
+      "dados": {
+        "profundidade": 100
+      }
+    },
+    {
+      "sessao": "sess_mwxzbjc0",
+      "tipo": "time_on_section",
+      "timestamp": 1795723358510,
+      "url": "http://127.0.0.1:3000/index.html?vscode-livepreview=true",
+      "viewport": {
+        "w": 423,
+        "h": 632
+      },
+      "scrollY": 1916.6666259765625,
+      "dados": {
+        "secao": "contato",
+        "duracao_s": 4
+      }
+    },
+    {
+      "sessao": "sess_mwxzbjc0",
+      "tipo": "time_on_section",
+      "timestamp": 1795723358793,
+      "url": "http://127.0.0.1:3000/index.html?vscode-livepreview=true",
+      "viewport": {
+        "w": 423,
+        "h": 632
+      },
+      "scrollY": 1130.630615234375,
+      "dados": {
+        "secao": "conteudo",
+        "duracao_s": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxzbjc0",
+      "tipo": "time_on_section",
+      "timestamp": 1795723359043,
+      "url": "http://127.0.0.1:3000/index.html?vscode-livepreview=true",
+      "viewport": {
+        "w": 423,
+        "h": 632
+      },
+      "scrollY": 442.56756591796875,
+      "dados": {
+        "secao": "destaques",
+        "duracao_s": 0
+      }
+    }
+  ]
+}
